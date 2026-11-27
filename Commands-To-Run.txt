@@ -1,0 +1,9 @@
+Use relative paths from the project root (ercs-ai-model-test/):
+
+Step	Directory	Command
+1	backend/	python init_db.py
+2	backend/	uvicorn main:app --port 8000
+3	frontend2/	npm install
+4	frontend2/	npm run dev
+
+Then open http://localhost:5173 in your browser. The API is at http://localhost:8001.
